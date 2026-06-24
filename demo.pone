@@ -1,0 +1,122 @@
+# Pone Language Demo Program
+# This showcases all the features of the language
+
+# ── Variables ──
+let name: str = "Pone"
+let version: int = 1
+let pi: float = 3.14159
+let debug: bool = true
+let nothing = nil
+
+print "=== Pone Language Demo ==="
+print "Language: " + name
+print "Version: " + str(version)
+print "Pi: " + str(pi)
+print "Truth value: " + str(debug)
+print "Nil value: " + str(nothing)
+print ""
+
+# ── Arithmetic ──
+let a: int = 10
+let b: int = 3
+
+print "=== Arithmetic ==="
+print "a = " + str(a) + ", b = " + str(b)
+print "a + b = " + str(a + b)
+print "a - b = " + str(a - b)
+print "a * b = " + str(a * b)
+print "a / b = " + str(a / b)
+print "a % b = " + str(a % b)
+print "a ^ b = " + str(a ^ b)
+print ""
+
+# ── Conditionals ──
+print "=== Conditionals ==="
+if a > b {
+    print "a is greater than b"
+} else {
+    print "a is not greater than b"
+}
+
+if a == 10 and b == 3 {
+    print "a is 10 AND b is 3"
+}
+
+if a == 5 or b == 3 {
+    print "Either a is 5 OR b is 3"
+}
+
+if not (a < b) {
+    print "a is not less than b"
+}
+print ""
+
+# ── While Loop ──
+print "=== While Loop ==="
+let count: int = 1
+while count <= 5 {
+    print "Count: " + str(count)
+    count = count + 1
+}
+print ""
+
+# ── Functions ──
+print "=== Functions ==="
+
+func greet(name: str) -> str {
+    return "Hello, " + name + "!"
+}
+
+func add(x: int, y: int) -> int {
+    return x + y
+}
+
+func factorial(n: int) -> int {
+    if n <= 1 {
+        return 1
+    }
+    return n * factorial(n - 1)
+}
+
+func fibonacci(n: int) -> int {
+    if n <= 1 {
+        return n
+    }
+    return fibonacci(n - 1) + fibonacci(n - 2)
+}
+
+let message = greet("World")
+print message
+print ""
+
+print "5 + 3 = " + str(add(5, 3))
+print ""
+
+print "Factorial of 7: " + str(factorial(7))
+print ""
+
+print "Fibonacci(10): " + str(fibonacci(10))
+print ""
+
+# ── Nested loops ──
+print "=== Multiplication Table ==="
+let i: int = 1
+while i <= 5 {
+    let j: int = 1
+    while j <= 5 {
+        print str(i) + " x " + str(j) + " = " + str(i * j)
+        j = j + 1
+    }
+    print ""
+    i = i + 1
+}
+
+# ── Built-in functions ──
+print "=== Built-ins ==="
+let greeting = "Hello, Pone Language!"
+print "len('" + greeting + "') = " + str(len(greeting))
+print "type(42) = " + str(type(42))
+print "type('hello') = " + str(type("hello"))
+print ""
+
+print "=== Done! ==="
